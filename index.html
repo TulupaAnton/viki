@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Вплив продуктів харчування на здоров'я людини — Вікіпедія</title>
+    <style>
+      /* Базові стилі, натхненні оформленням Вікіпедії */
+      :root {
+        --max-width: 980px;
+        --content-bg: #ffffff;
+        --page-bg: #f6f7f8;
+        --muted: #6a737c;
+        --link: #0645ad;
+        --link-visited: #0b0080;
+        --link-active: #faa700;
+        --border: #a7d7f9;
+        --serif: 'Linux Libertine', 'Georgia', 'Times New Roman', Times, serif;
+        --sans: 'Helvetica Neue', Arial, sans-serif;
+        --infobox-bg: #f8f9fa;
+        --toc-bg: #f8f9fa;
+        --toc-border: #a2a9b1;
+      }
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        margin: 0;
+        font-family: var(--sans);
+        background: var(--page-bg);
+        color: #222;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      /* Верхня панель навігації */
+      .top-nav {
+        width: 100%;
+        background: var(--content-bg);
+        border-bottom: 1px solid var(--border);
+        padding: 8px 0;
+        font-size: 13px;
+      }
+      .top-nav-container {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .top-nav-left {
+        display: flex;
+        gap: 20px;
+      }
+      .top-nav-right {
+        display: flex;
+        gap: 20px;
+      }
+      .top-nav a {
+        color: var(--link);
+        text-decoration: none;
+      }
+      .top-nav a:hover {
+        text-decoration: underline;
+      }
+
+      /* Основний контейнер */
+      .container {
+        max-width: var(--max-width);
+        background: var(--content-bg);
+        padding: 20px 40px;
+        margin-top: 0;
+        flex: 1;
+      }
+
+      /* Заголовок статті */
+      header .title {
+        font-family: var(--serif);
+        font-size: 28px;
+        margin: 0 0 6px 0;
+        font-weight: 400;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 8px;
+      }
+      header .subtitle {
+        color: var(--muted);
+        font-size: 13px;
+        margin: 0 0 18px 0;
+        font-style: italic;
+      }
+
+      /* Вступний абзац */
+      .lead {
+        font-size: 14px;
+        margin-bottom: 18px;
+      }
+
+      /* Зміст */
+      nav.toc {
+        border: 1px solid var(--toc-border);
+        background: var(--toc-bg);
+        padding: 12px;
+        margin: 0 0 18px 0;
+        font-size: 14px;
+        width: auto;
+        display: table;
+      }
+      nav.toc .toc-title {
+        font-weight: 700;
+        text-align: center;
+      }
+      nav.toc ul {
+        margin: 0;
+        padding-left: 1.5rem;
+      }
+      nav.toc a {
+        color: var(--link);
+        text-decoration: none;
+      }
+      nav.toc a:hover {
+        text-decoration: underline;
+      }
+
+      /* Основний контент */
+      main {
+        display: grid;
+        grid-template-columns: 1fr 320px;
+        gap: 24px;
+        align-items: start;
+      }
+
+      article {
+        min-width: 0;
+      }
+
+      /* Заголовки статті */
+      h2 {
+        font-family: var(--serif);
+        font-size: 22px;
+        margin-top: 28px;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 6px;
+        font-weight: 400;
+      }
+      h3 {
+        font-family: var(--serif);
+        font-size: 18px;
+        margin-top: 20px;
+        font-weight: 400;
+      }
+
+      /* Абзаци */
+      p {
+        margin: 14px 0;
+        font-size: 14px;
+        line-height: 1.6;
+      }
+
+      /* Інфобокс праворуч */
+      aside.infobox {
+        background: var(--infobox-bg);
+        border: 1px solid var(--toc-border);
+        padding: 12px;
+        font-size: 14px;
+        line-height: 1.4;
+        position: sticky;
+        top: 18px;
+      }
+      aside.infobox h4 {
+        font-family: var(--serif);
+        margin: 0 0 8px 0;
+        font-size: 16px;
+        font-weight: 700;
+        text-align: center;
+        border-bottom: 1px solid var(--toc-border);
+        padding-bottom: 6px;
+      }
+      aside.infobox dl {
+        margin: 0;
+      }
+      aside.infobox dt {
+        font-weight: 700;
+        margin-top: 8px;
+      }
+      aside.infobox dd {
+        margin: 0 0 8px 0;
+      }
+
+      /* Списки, таблиці */
+      ul {
+        margin: 12px 0 12px 1.5rem;
+        font-size: 14px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin: 12px 0;
+        font-size: 14px;
+      }
+      table th,
+      table td {
+        border: 1px solid var(--toc-border);
+        padding: 8px;
+        text-align: left;
+      }
+      table th {
+        background: var(--infobox-bg);
+      }
+
+      /* Посилання і сноски */
+      a {
+        color: var(--link);
+        text-decoration: none;
+      }
+      a:visited {
+        color: var(--link-visited);
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      a:active {
+        color: var(--link-active);
+      }
+      .ref-list {
+        font-size: 13px;
+        margin-top: 18px;
+        border-top: 1px solid var(--border);
+        padding-top: 12px;
+      }
+      .ref-list li {
+        margin-bottom: 8px;
+      }
+
+      /* Нижній колонтитул */
+      footer {
+        width: 100%;
+        background: var(--content-bg);
+        border-top: 1px solid var(--border);
+        padding: 20px 0;
+        margin-top: 30px;
+        font-size: 13px;
+      }
+      .footer-container {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+      }
+      .footer-links a {
+        margin-right: 12px;
+      }
+
+      /* Мобільна адаптація */
+      @media (max-width: 900px) {
+        main {
+          grid-template-columns: 1fr;
+        }
+        aside.infobox {
+          position: static;
+        }
+        .container {
+          padding: 20px;
+        }
+        .top-nav-container,
+        .footer-container {
+          flex-direction: column;
+          gap: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Верхня панель навігації -->
+    <div class="top-nav">
+      <div class="top-nav-container">
+        <div class="top-nav-left">
+          <a href="#">Стаття</a>
+          <a href="#">Обговорення</a>
+        </div>
+        <div class="top-nav-right">
+          <a href="#">Читати</a>
+          <a href="#">Редагувати</a>
+          <a href="#">Перегляд коду</a>
+          <a href="#">Історія</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Основний контент -->
+    <div class="container" role="main">
+      <header>
+        <h1 class="title">Вплив продуктів харчування на здоров'я людини</h1>
+        <div class="subtitle">Матеріал з Вікіпедії — вільної енциклопедії</div>
+      </header>
+
+      <p class="lead">
+        Ця стаття розглядає, яким чином харчові продукти та харчова поведінка
+        впливають на фізичний, психічний і соціальний стан людини. Подано
+        узагальнення механізмів впливу, основні групи продуктів, ризики та
+        практичні поради.
+      </p>
+
+      <nav class="toc" aria-label="Зміст">
+        <div class="toc-title">Зміст</div>
+        <ul>
+          <li><a href="#mechanisms">1 Короткий огляд механізмів впливу</a></li>
+          <li><a href="#groups">2 Основні групи продуктів</a></li>
+          <li><a href="#recommendations">3 Рекомендації</a></li>
+          <li><a href="#ukraine">4 Український контекст</a></li>
+          <li><a href="#refs">5 Джерела</a></li>
+        </ul>
+      </nav>
+
+      <main>
+        <article>
+          <section id="mechanisms">
+            <h2>Короткий огляд механізмів впливу</h2>
+            <p>
+              <strong>Енергетичний баланс.</strong> Надлишок калорій при низькій
+              фізичній активності спричиняє відкладення жиру й ожиріння; дефіцит
+              — втрату маси тіла та виснаження.
+            </p>
+            <p>
+              <strong>Макро- та мікронутрієнти.</strong> Білки, жири й вуглеводи
+              дають енергію; вітаміни й мінерали — каталізатори метаболічних
+              процесів. Дефіцити (наприклад, заліза, йоду, вітаміну D) мають
+              конкретні наслідки для здоров'я.
+            </p>
+            <p>
+              <strong>Специфічні компоненти їжі.</strong> Насичені й трансжири,
+              доданий цукор та надлишок солі підвищують ризики серцево-судинних
+              хвороб, гіпертонії та метаболічних розладів. Клітковина, моно- та
+              поліненасичені жири, антиоксиданти — асоціюються зі зниженим
+              ризиком хронічних захворювань.
+            </p>
+          </section>
+
+          <section id="groups">
+            <h2>Основні групи продуктів і їхній вплив</h2>
+
+            <h3>Фрукти та овочі</h3>
+            <p>
+              Джерело вітамінів, мінералів, клітковини та фітохімікатів.
+              Регулярне споживання пов'язане зі зменшеним ризиком
+              серцево-судинних хвороб і деяких видів раку.
+            </p>
+
+            <h3>Цільні зерна і продукти з клітковиною</h3>
+            <p>
+              Покращують травлення, допомагають контролювати рівень глюкози й
+              знижують ризик діабету 2-го типу.
+            </p>
+
+            <h3>Білкові продукти</h3>
+            <p>
+              Риба, бобові, птиця й молочні продукти необхідні для росту й
+              відновлення тканин; жирна риба — джерело омега-3-жирних кислот.
+            </p>
+
+            <h3>Червоне та перероблене м'ясо</h3>
+            <p>
+              Часте й надмірне споживання пов'язують із підвищеним ризиком
+              колоректального раку та серцево-судинних захворювань.
+            </p>
+
+            <h3>Продукти з високим вмістом доданого цукру і трансжирів</h3>
+            <p>
+              Асоціюються з карієсом, ожирінням, метаболічними розладами і
+              підвищеним ризиком серцево-судинних захворювань.
+            </p>
+          </section>
+
+          <section id="recommendations">
+            <h2>Практичні рекомендації</h2>
+            <ul>
+              <li>Щодня споживайте мінімум 5 порцій овочів і фруктів.</li>
+              <li>Обирайте цільнозернові продукти замість рафінованих.</li>
+              <li>Обмежте споживання доданого цукру та солодких напоїв.</li>
+              <li>
+                Зменшіть кількість продуктів із високим вмістом насичених і
+                трансжирів.
+              </li>
+              <li>
+                Включайте бобові, горіхи й рибу як джерела корисних жирів і
+                білка.
+              </li>
+            </ul>
+          </section>
+
+          <section id="ukraine">
+            <h2>Український контекст</h2>
+            <p>
+              В Україні розробляються національні матеріали і програми з
+              просвіти щодо здорового харчування, реформується шкільне
+              харчування та проводяться інформаційні кампанії. Локальні
+              ініціативи враховують доступність і культурні звички в харчуванні.
+            </p>
+          </section>
+
+          <section id="refs">
+            <h2>Джерела</h2>
+            <ol class="ref-list">
+              <li>
+                World Health Organization — <em>Healthy diet</em> (інформаційні
+                матеріали).
+              </li>
+              <li>
+                Food and Agriculture Organization — рекомендації з харчування та
+                харчових систем.
+              </li>
+              <li>
+                Підручники з нутриціології та відкриті навчальні матеріали (Open
+                Textbook Library).
+              </li>
+              <li>
+                Національні матеріали Міністерства охорони здоров'я України щодо
+                здорового харчування.
+              </li>
+            </ol>
+          </section>
+        </article>
+
+        <aside class="infobox" aria-labelledby="infobox-title">
+          <h4 id="infobox-title">
+            Вплив продуктів харчування на здоров'я людини
+          </h4>
+          <dl>
+            <dt>Тема</dt>
+            <dd>Вплив їжі на фізичне, психічне та соціальне здоров'я людини</dd>
+            <dt>Ключові фактори</dt>
+            <dd>Енергетичний баланс, макро- та мікронутрієнти, склад дієти</dd>
+            <dt>Рекомендації</dt>
+            <dd>
+              Різноманітність, фрукти та овочі, цільні зерна, помірне споживання
+              тваринних продуктів
+            </dd>
+          </dl>
+        </aside>
+      </main>
+    </div>
+
+    <!-- Нижній колонтитул -->
+    <footer>
+      <div class="footer-container">
+        <div class="footer-links">
+          <a href="#">Про Вікіпедію</a>
+          <a href="#">Відмова від відповідальності</a>
+          <a href="#">Кодекс поведінки</a>
+          <a href="#">Розробники</a>
+          <a href="#">Статистика</a>
+          <a href="#">Заяви про кукі</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
